@@ -136,6 +136,107 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* =========================================================================
+          SEASON'S GREETINGS FROM PROQUANIC
+          ========================================================================= */}
+      <section aria-labelledby="seasons-greetings-heading" className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="relative overflow-hidden rounded-xl bg-[#0B192C] text-white border border-slate-800 shadow-lg">
+          {/* Restrained seasonal top accent line in orange and warm gold */}
+          <div className="h-1 w-full bg-gradient-to-r from-orange-600 via-amber-400 to-orange-600" />
+
+          {/* Subtle corner geometric accent (no flashing or cartoon graphics) */}
+          <svg
+            aria-hidden="true"
+            className="pointer-events-none absolute right-6 top-6 w-28 h-28 text-amber-400/10 hidden sm:block"
+            viewBox="0 0 120 120"
+            fill="none"
+          >
+            <path
+              d="M60 6L66 54L114 60L66 66L60 114L54 66L6 60L54 54L60 6Z"
+              stroke="currentColor"
+              strokeWidth="1.5"
+            />
+            <circle cx="60" cy="60" r="26" stroke="currentColor" strokeWidth="1" strokeDasharray="3 4" />
+          </svg>
+
+          <div className="p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center relative z-10">
+            <div className="lg:col-span-8 space-y-4">
+              <div className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-orange-400">
+                <svg
+                  aria-hidden="true"
+                  className="w-4 h-4 text-amber-300 shrink-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10L12 2Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span>Christmas &amp; New Year Message</span>
+              </div>
+
+              <h2
+                id="seasons-greetings-heading"
+                className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight"
+              >
+                SEASON&apos;S GREETINGS FROM PROQUANIC
+              </h2>
+
+              <div className="space-y-3 text-xs sm:text-sm text-slate-200 leading-relaxed max-w-3xl">
+                <p>
+                  As the year comes to a close, we extend our sincere appreciation to our customers, suppliers and
+                  business partners for their continued support.
+                </p>
+                <p>
+                  We wish you and your families safe travels, a Merry Christmas and a Happy New Year filled with
+                  productivity, growth and success.
+                </p>
+                <p className="font-semibold text-orange-300">
+                  We look forward to serving you again in 2027.
+                </p>
+              </div>
+            </div>
+
+            <div className="lg:col-span-4 bg-slate-900/75 border border-slate-800 rounded-lg p-5 space-y-3.5">
+              <div className="space-y-1">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-amber-300 block">
+                  Continue Exploring
+                </span>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Browse our industrial supplies and machinery pages anytime. Enquiries submitted during the annual
+                  shutdown will be attended to when operations resume on Monday, 11 January 2027.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-2 pt-1">
+                <Link
+                  href="/products"
+                  className="w-full inline-flex items-center justify-between px-3.5 py-2.5 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded transition-colors"
+                >
+                  <span>Explore Products &amp; Supplies</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  href="/machinery-equipment"
+                  className="w-full inline-flex items-center justify-between px-3.5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 text-xs font-semibold rounded transition-colors"
+                >
+                  <span>Browse Machinery Solutions</span>
+                  <ChevronRight className="w-3.5 h-3.5 text-orange-400" />
+                </Link>
+                <Link
+                  href="/request-a-quotation"
+                  className="w-full inline-flex items-center justify-between px-3.5 py-2 text-xs font-semibold text-orange-300 hover:text-orange-200 transition-colors"
+                >
+                  <span>Submit a Quotation Enquiry</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
           CATALOGUE SCOPE STATEMENT (F)
           ========================================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">

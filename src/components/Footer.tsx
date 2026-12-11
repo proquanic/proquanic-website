@@ -89,6 +89,29 @@ export const Footer: React.FC = () => {
         </div>
       </div>
 
+      {/* Concise Seasonal Greeting & Reopening Strip */}
+      <div className="bg-[#0B192C] border-b border-slate-800/80 px-4 sm:px-6 py-3.5">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+          <div className="flex items-start sm:items-center gap-2.5 text-slate-200">
+            <svg
+              aria-hidden="true"
+              className="w-3.5 h-3.5 text-amber-300 shrink-0 mt-0.5 sm:mt-0"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10L12 2Z" fill="currentColor" />
+            </svg>
+            <p className="leading-relaxed">
+              <span className="font-bold text-orange-400 uppercase tracking-wider mr-1.5">Season&apos;s Greetings:</span>
+              Wishing our customers, suppliers and business partners a Merry Christmas and a prosperous 2027.
+            </p>
+          </div>
+          <span className="text-[11px] text-slate-400 sm:text-right shrink-0">
+            Shutdown enquiries attended to from <span className="text-orange-300 font-medium">Monday, 11 January 2027</span>
+          </span>
+        </div>
+      </div>
+
       {/* Main 5-Column Industrial Footer */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-8">

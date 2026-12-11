@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { RouterProvider, useRouter } from "./utils/router";
 import { RfqProvider } from "./context/RfqContext";
 import { Navbar } from "./components/Navbar";
+import { AnnualShutdownBanner } from "./components/AnnualShutdownBanner";
 import { Footer } from "./components/Footer";
 import { FloatingWhatsApp } from "./components/FloatingWhatsApp";
 import { CookieConsentBanner } from "./components/CookieConsentBanner";
@@ -344,6 +345,7 @@ const AppContent: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
       <Navbar />
+      <AnnualShutdownBanner />
       <main className="flex-1">{renderCurrentView()}</main>
       <FloatingWhatsApp />
       <Footer />
