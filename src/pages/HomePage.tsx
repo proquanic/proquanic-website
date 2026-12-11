@@ -24,18 +24,92 @@ import { getLatestArticles } from "../data/articles";
 
 export const HomePage: React.FC = () => {
   return (
-    <div className="space-y-16 sm:space-y-24 pb-16">
+    <div className="space-y-12 sm:space-y-16 pb-16">
       {/* =========================================================================
           HERO SECTION
           ========================================================================= */}
-      <section className="relative bg-slate-900 text-white overflow-hidden border-b border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <section className="relative bg-gradient-to-br from-[#0B192C] via-[#0F172A] to-[#0B2A22] text-white overflow-hidden border-b border-amber-400/25">
+        {/* Warm Festive Ambient Glow & Restrained Summer Christmas Evergreen Wash */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(245,158,11,0.18),transparent_48%),radial-gradient(ellipse_at_bottom_left,rgba(16,185,129,0.16),transparent_50%)]"
+        />
+
+        {/* Delicate Top Evergreen & Gold Sprig Accent (Left Corner, Non-Blocking) */}
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute top-0 left-0 w-44 sm:w-64 h-28 sm:h-36 text-emerald-400/35"
+          viewBox="0 0 260 140"
+          fill="none"
+        >
+          <path
+            d="M-8 14C44 26 92 22 146 6M14 22C34 42 54 52 78 56M48 20C64 38 82 46 106 46M86 16C102 30 118 35 138 32M18 16C28 6 42 4 58 6M68 18C80 6 96 4 114 4"
+            stroke="currentColor"
+            strokeWidth="1.75"
+            strokeLinecap="round"
+          />
+          <circle cx="42" cy="33" r="3" fill="#F59E0B" fillOpacity="0.65" />
+          <circle cx="94" cy="27" r="2.5" fill="#EA580C" fillOpacity="0.7" />
+          <circle cx="122" cy="14" r="2.5" fill="#FDE68A" fillOpacity="0.75" />
+        </svg>
+
+        {/* Precision Hanging Christmas Ornaments & Celebratory Stars (Upper Right — Clearly Visible on Desktop, Compact on Mobile) */}
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute top-0 right-2 sm:right-8 lg:right-14 w-48 sm:w-72 lg:w-80 h-36 sm:h-48"
+          viewBox="0 0 320 190"
+          fill="none"
+        >
+          {/* Evergreen corner pine branch arc */}
+          <path
+            d="M148 6C205 22 262 24 324 12M190 16C206 32 222 38 240 40M232 20C250 36 268 42 290 42M270 18C284 30 298 34 316 32"
+            stroke="#10B981"
+            strokeOpacity="0.4"
+            strokeWidth="1.75"
+            strokeLinecap="round"
+          />
+          {/* Left suspended brushed-gold ornament */}
+          <line x1="176" y1="0" x2="176" y2="54" stroke="#FDE68A" strokeOpacity="0.55" strokeWidth="1.2" />
+          <rect x="171" y="52" width="10" height="5" rx="1.5" fill="#F59E0B" fillOpacity="0.85" />
+          <circle cx="176" cy="73" r="16" fill="#F59E0B" fillOpacity="0.22" stroke="#FCD34D" strokeOpacity="0.7" strokeWidth="1.5" />
+          <path d="M164 73H188" stroke="#FDE68A" strokeOpacity="0.55" strokeWidth="1.2" />
+          <path d="M176 61L177.5 71.5L188 73L177.5 74.5L176 85L174.5 74.5L164 73L174.5 71.5L176 61Z" fill="#FDE68A" fillOpacity="0.7" />
+
+          {/* Center suspended Proquanic orange & gold ornament */}
+          <line x1="234" y1="0" x2="234" y2="82" stroke="#FDE68A" strokeOpacity="0.6" strokeWidth="1.25" />
+          <rect x="228" y="80" width="12" height="6" rx="1.5" fill="#F59E0B" fillOpacity="0.9" />
+          <circle cx="234" cy="107" r="21" fill="#EA580C" fillOpacity="0.26" stroke="#FDBA74" strokeOpacity="0.75" strokeWidth="1.5" />
+          <circle cx="234" cy="107" r="13" stroke="#FDE68A" strokeOpacity="0.4" strokeWidth="1" strokeDasharray="2 3" />
+          <circle cx="228" cy="100" r="3.5" fill="#FFFFFF" fillOpacity="0.25" />
+
+          {/* Right suspended emerald evergreen ornament */}
+          <line x1="286" y1="0" x2="286" y2="46" stroke="#FDE68A" strokeOpacity="0.5" strokeWidth="1.2" />
+          <rect x="281" y="44" width="10" height="5" rx="1.5" fill="#F59E0B" fillOpacity="0.85" />
+          <circle cx="286" cy="64" r="15" fill="#10B981" fillOpacity="0.22" stroke="#6EE7B7" strokeOpacity="0.6" strokeWidth="1.5" />
+          <path d="M275 64C281 59 291 59 297 64" stroke="#A7F3D0" strokeOpacity="0.55" strokeWidth="1.2" />
+
+          {/* Celebratory precision 4-point golden stars */}
+          <path d="M138 36L140.2 42.8L147 45L140.2 47.2L138 54L135.8 47.2L129 45L135.8 42.8L138 36Z" fill="#FDE68A" fillOpacity="0.75" />
+          <path d="M206 38L207.5 42.5L212 44L207.5 45.5L206 50L204.5 45.5L200 44L204.5 42.5L206 38Z" fill="#FCD34D" fillOpacity="0.65" />
+          <path d="M266 96L267.8 101.2L273 103L267.8 104.8L266 110L264.2 104.8L259 103L264.2 101.2L266 96Z" fill="#FDE68A" fillOpacity="0.65" />
+        </svg>
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Hero Text */}
-          <div className="lg:col-span-7 space-y-6 sm:space-y-7 z-10">
-            {/* 1. Location and Southern African B2B supply badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-slate-800/90 border border-slate-700/80 rounded-full text-xs font-medium text-slate-300 shadow-sm">
-              <span className="w-2 h-2 rounded-full bg-amber-500" />
-              <span>Bulawayo, Zimbabwe · Southern African B2B Supply</span>
+          <div className="lg:col-span-7 space-y-5 sm:space-y-6 z-10">
+            {/* 1. Location and Seasonal Corporate Greeting Row */}
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-slate-800/90 border border-slate-700/80 rounded-full text-xs font-medium text-slate-300 shadow-sm">
+                <span className="w-2 h-2 rounded-full bg-amber-500" />
+                <span>Bulawayo, Zimbabwe · Southern African B2B Supply</span>
+              </div>
+
+              <div className="inline-flex items-center gap-2 text-xs font-semibold text-amber-300">
+                <svg aria-hidden="true" className="w-3.5 h-3.5 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" fill="currentColor" />
+                </svg>
+                <span>Season&apos;s Greetings · Welcome 2027</span>
+              </div>
             </div>
 
             {/* 2. Dominant Brand Name Lockup & 3. Supporting Headline */}
@@ -68,7 +142,7 @@ export const HomePage: React.FC = () => {
               Specialized procurement and supply of engineering steels, precision cutting tools, machine tooling, and industrial workshop machinery for manufacturing, mining, and fabrication operations.
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
                 href="/products"
                 className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-slate-950 bg-amber-500 hover:bg-amber-400 rounded transition-all shadow-md hover:shadow-lg whitespace-nowrap"
@@ -95,7 +169,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Quick Trust Highlights */}
-            <div className="pt-6 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs text-slate-300">
+            <div className="pt-5 border-t border-slate-800/90 grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs text-slate-300">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-amber-500 shrink-0" />
                 <span>Verified Material Specs</span>
@@ -112,8 +186,8 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Hero Visual */}
-          <div className="lg:col-span-5 relative">
-            <div className="relative rounded-lg overflow-hidden border border-slate-700 shadow-2xl bg-slate-800">
+          <div className="lg:col-span-5 relative z-10">
+            <div className="relative rounded-lg overflow-hidden border border-amber-400/35 shadow-[0_20px_50px_-12px_rgba(245,158,11,0.16)] bg-slate-800">
               <SafeImage
                 src="/images/hero/hero-industrial.jpg"
                 alt="Black Zimbabwean procurement and engineering professionals reviewing machinery catalogues and technical specifications"
@@ -121,14 +195,23 @@ export const HomePage: React.FC = () => {
                 fallbackTitle="Industrial Procurement & Supply"
                 priority={true}
               />
-              <div className="p-4 bg-slate-900 border-t border-slate-800">
+              <div className="p-4 bg-[#0B192C] border-t border-amber-400/25 space-y-2.5">
                 <div className="flex items-center justify-between text-xs">
-                  <span className="font-semibold text-white">Industrial Procurement & Supply</span>
+                  <span className="font-semibold text-white">Industrial Procurement &amp; Supply</span>
                   <span className="font-mono text-amber-400">Bulawayo, Zimbabwe</span>
                 </div>
-                <p className="text-[11px] text-slate-400 mt-1">
+                <p className="text-[11px] text-slate-300 leading-relaxed">
                   Connecting businesses with quality industrial machinery, engineering materials and workshop supplies through trusted procurement and supply channels.
                 </p>
+                <div className="pt-2 border-t border-slate-800 flex items-center justify-between gap-2 text-[11px]">
+                  <span className="inline-flex items-center gap-1.5 font-semibold text-amber-300">
+                    <svg aria-hidden="true" className="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none">
+                      <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" fill="currentColor" />
+                    </svg>
+                    <span>Merry Christmas &amp; Happy 2027</span>
+                  </span>
+                  <span className="text-emerald-300 font-medium whitespace-nowrap">Resuming 11 Jan 2027</span>
+                </div>
               </div>
             </div>
           </div>
@@ -136,100 +219,155 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          SEASON'S GREETINGS FROM PROQUANIC
+          SEASON'S GREETINGS FROM PROQUANIC & WELCOME 2027 SHOWCASE
           ========================================================================= */}
       <section aria-labelledby="seasons-greetings-heading" className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="relative overflow-hidden rounded-xl bg-[#0B192C] text-white border border-slate-800 shadow-lg">
-          {/* Restrained seasonal top accent line in orange and warm gold */}
-          <div className="h-1 w-full bg-gradient-to-r from-orange-600 via-amber-400 to-orange-600" />
+        <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0B192C] via-[#0E233A] to-[#0B2E26] text-white border border-amber-400/35 shadow-xl">
+          {/* Warm seasonal top gradient bar */}
+          <div className="h-1.5 w-full bg-gradient-to-r from-orange-600 via-amber-300 to-emerald-500" />
 
-          {/* Subtle corner geometric accent (no flashing or cartoon graphics) */}
+          {/* Ambient festive warm light & emerald glow */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(245,158,11,0.16),transparent_48%),radial-gradient(ellipse_at_bottom_left,rgba(16,185,129,0.14),transparent_52%)]"
+          />
+
+          {/* Refined Festive Ornament & Starburst Corner Artwork */}
           <svg
             aria-hidden="true"
-            className="pointer-events-none absolute right-6 top-6 w-28 h-28 text-amber-400/10 hidden sm:block"
-            viewBox="0 0 120 120"
+            className="pointer-events-none absolute right-5 top-4 w-36 h-36 sm:w-44 sm:h-44 opacity-80 hidden md:block"
+            viewBox="0 0 180 180"
             fill="none"
           >
             <path
-              d="M60 6L66 54L114 60L66 66L60 114L54 66L6 60L54 54L60 6Z"
-              stroke="currentColor"
+              d="M72 8C110 20 144 20 176 12M106 16C116 28 128 34 142 36M140 16C150 28 160 32 174 32"
+              stroke="#34D399"
+              strokeOpacity="0.45"
               strokeWidth="1.5"
+              strokeLinecap="round"
             />
-            <circle cx="60" cy="60" r="26" stroke="currentColor" strokeWidth="1" strokeDasharray="3 4" />
+            <line x1="118" y1="8" x2="118" y2="48" stroke="#FDE68A" strokeOpacity="0.5" strokeWidth="1.2" />
+            <circle cx="118" cy="64" r="14" fill="#F59E0B" fillOpacity="0.2" stroke="#FCD34D" strokeOpacity="0.65" strokeWidth="1.5" />
+            <line x1="154" y1="8" x2="154" y2="34" stroke="#FDE68A" strokeOpacity="0.45" strokeWidth="1.2" />
+            <circle cx="154" cy="46" r="10" fill="#EA580C" fillOpacity="0.24" stroke="#FDBA74" strokeOpacity="0.65" strokeWidth="1.5" />
+            <path
+              d="M84 44L87 55L98 58L87 61L84 72L81 61L70 58L81 55L84 44Z"
+              fill="#FDE68A"
+              fillOpacity="0.55"
+            />
           </svg>
 
-          <div className="p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center relative z-10">
-            <div className="lg:col-span-8 space-y-4">
-              <div className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-orange-400">
-                <svg
-                  aria-hidden="true"
-                  className="w-4 h-4 text-amber-300 shrink-0"
-                  viewBox="0 0 24 24"
-                  fill="none"
+          <div className="p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch relative z-10">
+            {/* Left Column: Season's Greetings from Proquanic */}
+            <div className="lg:col-span-7 flex flex-col justify-between space-y-6">
+              <div className="space-y-4">
+                <div className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-amber-300">
+                  <svg aria-hidden="true" className="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" fill="currentColor" />
+                  </svg>
+                  <span>Christmas &amp; New Year Message</span>
+                </div>
+
+                <h2
+                  id="seasons-greetings-heading"
+                  className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight text-balance"
                 >
-                  <path
-                    d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10L12 2Z"
-                    fill="currentColor"
-                  />
-                </svg>
-                <span>Christmas &amp; New Year Message</span>
+                  SEASON&apos;S GREETINGS FROM PROQUANIC
+                </h2>
+
+                <div className="space-y-3.5 text-sm sm:text-[15px] text-slate-200 leading-relaxed max-w-2xl">
+                  <p>
+                    As the year comes to a close, we extend our sincere appreciation to our customers, suppliers and
+                    business partners for their continued support.
+                  </p>
+                  <p>
+                    We wish you and your families safe travels, a Merry Christmas and a Happy New Year filled with
+                    productivity, growth and success.
+                  </p>
+                  <p className="font-semibold text-amber-300">
+                    We look forward to serving you again in 2027.
+                  </p>
+                </div>
               </div>
 
-              <h2
-                id="seasons-greetings-heading"
-                className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight"
-              >
-                SEASON&apos;S GREETINGS FROM PROQUANIC
-              </h2>
-
-              <div className="space-y-3 text-xs sm:text-sm text-slate-200 leading-relaxed max-w-3xl">
-                <p>
-                  As the year comes to a close, we extend our sincere appreciation to our customers, suppliers and
-                  business partners for their continued support.
+              {/* Subtle Action Links + Shutdown Enquiry Clarification */}
+              <div className="pt-5 border-t border-white/10 space-y-3">
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Explore our industrial products, machinery portal or quotation request form anytime. Enquiries submitted
+                  during the annual shutdown will be attended to when operations resume on{" "}
+                  <span className="font-semibold text-white whitespace-nowrap">Monday, 11 January 2027</span>.
                 </p>
-                <p>
-                  We wish you and your families safe travels, a Merry Christmas and a Happy New Year filled with
-                  productivity, growth and success.
-                </p>
-                <p className="font-semibold text-orange-300">
-                  We look forward to serving you again in 2027.
-                </p>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <Link
+                    href="/products"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded transition-colors whitespace-nowrap"
+                  >
+                    <span>Explore Products</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                  <Link
+                    href="/machinery-equipment"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 bg-slate-800/90 hover:bg-slate-700 text-slate-100 border border-slate-600/80 text-xs font-semibold rounded transition-colors whitespace-nowrap"
+                  >
+                    <span>Browse Machinery</span>
+                    <ChevronRight className="w-3.5 h-3.5 text-amber-300" />
+                  </Link>
+                  <Link
+                    href="/request-a-quotation"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2.5 text-xs font-semibold text-amber-300 hover:text-amber-200 bg-white/5 hover:bg-white/10 border border-amber-400/30 rounded transition-colors whitespace-nowrap"
+                  >
+                    <span>Request a Quotation</span>
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
             </div>
 
-            <div className="lg:col-span-4 bg-slate-900/75 border border-slate-800 rounded-lg p-5 space-y-3.5">
-              <div className="space-y-1">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-amber-300 block">
-                  Continue Exploring
-                </span>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  Browse our industrial supplies and machinery pages anytime. Enquiries submitted during the annual
-                  shutdown will be attended to when operations resume on Monday, 11 January 2027.
-                </p>
-              </div>
+            {/* Right Column: WELCOME 2027 Visual Message Card */}
+            <div className="lg:col-span-5 flex">
+              <div className="relative w-full overflow-hidden rounded-xl bg-[#071625]/90 border border-amber-400/40 p-6 sm:p-7 flex flex-col justify-between gap-5 shadow-lg">
+                {/* Warm Gold Starlight Crest */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -top-12 -right-12 w-40 h-40 rounded-full bg-amber-400/15 blur-2xl"
+                />
 
-              <div className="flex flex-col gap-2 pt-1">
-                <Link
-                  href="/products"
-                  className="w-full inline-flex items-center justify-between px-3.5 py-2.5 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded transition-colors"
-                >
-                  <span>Explore Products &amp; Supplies</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-                <Link
-                  href="/machinery-equipment"
-                  className="w-full inline-flex items-center justify-between px-3.5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 text-xs font-semibold rounded transition-colors"
-                >
-                  <span>Browse Machinery Solutions</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-orange-400" />
-                </Link>
-                <Link
-                  href="/request-a-quotation"
-                  className="w-full inline-flex items-center justify-between px-3.5 py-2 text-xs font-semibold text-orange-300 hover:text-orange-200 transition-colors"
-                >
-                  <span>Submit a Quotation Enquiry</span>
-                  <ChevronRight className="w-3.5 h-3.5" />
-                </Link>
+                <div className="relative z-10 space-y-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-300">
+                      New Year Outlook
+                    </span>
+                    <svg aria-hidden="true" className="w-7 h-7 text-amber-300" viewBox="0 0 32 32" fill="none">
+                      <path
+                        d="M16 2L18.6 13.4L30 16L18.6 18.6L16 30L13.4 18.6L2 16L13.4 13.4L16 2Z"
+                        fill="currentColor"
+                        fillOpacity="0.9"
+                      />
+                      <circle cx="16" cy="16" r="10.5" stroke="currentColor" strokeOpacity="0.35" strokeWidth="1" />
+                    </svg>
+                  </div>
+
+                  <div className="space-y-2.5">
+                    <h3 className="text-3xl sm:text-4xl font-black tracking-tight text-white leading-none tabular-nums">
+                      WELCOME <span className="text-amber-300">2027</span>
+                    </h3>
+                    <div className="h-0.5 w-16 bg-gradient-to-r from-orange-500 via-amber-300 to-emerald-400 rounded-full" />
+                    <p className="text-sm sm:text-[15px] text-slate-200 leading-relaxed pt-1">
+                      A year of new opportunities, productivity, growth and successful partnerships.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="relative z-10 pt-4 border-t border-amber-400/20 space-y-1.5 text-xs">
+                  <div className="flex items-center justify-between text-slate-300">
+                    <span className="text-slate-400">Operations Resume</span>
+                    <span className="font-semibold text-amber-300">Monday, 11 January 2027</span>
+                  </div>
+                  <div className="flex items-center justify-between text-slate-300">
+                    <span className="text-slate-400">Procurement Hub</span>
+                    <span className="font-medium text-white">Bulawayo · Southern Africa</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

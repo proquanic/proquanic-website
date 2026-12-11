@@ -12,6 +12,7 @@
   footer,
   aside,
   button,
+  [aria-label="Annual Shutdown Notice"],
   a[href^="https://wa.me"] {
     display: none !important;
   }

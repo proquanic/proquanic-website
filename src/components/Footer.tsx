@@ -90,24 +90,27 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Concise Seasonal Greeting & Reopening Strip */}
-      <div className="bg-[#0B192C] border-b border-slate-800/80 px-4 sm:px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-          <div className="flex items-start sm:items-center gap-2.5 text-slate-200">
+      <div className="bg-gradient-to-r from-[#0B192C] via-[#0E2B24] to-[#0B192C] border-y border-amber-400/25 px-4 sm:px-6 py-4">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-2.5 text-xs">
+          <div className="flex items-start sm:items-center gap-2.5 text-slate-100">
             <svg
               aria-hidden="true"
-              className="w-3.5 h-3.5 text-amber-300 shrink-0 mt-0.5 sm:mt-0"
+              className="w-4 h-4 text-amber-300 shrink-0 mt-0.5 sm:mt-0"
               viewBox="0 0 24 24"
               fill="none"
             >
-              <path d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10L12 2Z" fill="currentColor" />
+              <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" fill="currentColor" />
             </svg>
             <p className="leading-relaxed">
-              <span className="font-bold text-orange-400 uppercase tracking-wider mr-1.5">Season&apos;s Greetings:</span>
-              Wishing our customers, suppliers and business partners a Merry Christmas and a prosperous 2027.
+              <span className="font-extrabold text-amber-300 uppercase tracking-wider mr-2">
+                Season&apos;s Greetings · Welcome 2027:
+              </span>
+              Wishing our customers, suppliers and business partners a Merry Christmas and a prosperous New Year.
             </p>
           </div>
-          <span className="text-[11px] text-slate-400 sm:text-right shrink-0">
-            Shutdown enquiries attended to from <span className="text-orange-300 font-medium">Monday, 11 January 2027</span>
+          <span className="text-[11px] sm:text-xs text-emerald-200 md:text-right shrink-0">
+            Enquiries remain open · Normal operations resume{" "}
+            <span className="text-amber-300 font-semibold whitespace-nowrap">Monday, 11 January 2027</span>
           </span>
         </div>
       </div>
